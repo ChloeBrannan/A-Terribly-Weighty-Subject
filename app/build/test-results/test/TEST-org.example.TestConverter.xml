@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.TestConverter" tests="12" skipped="0" failures="2" errors="0" timestamp="2026-01-18T02:14:46" hostname="DESKTOP-85G73RS" time="0.044">
+  <properties/>
+  <testcase name="test16OuncesToPoundsAndOunces()" classname="org.example.TestConverter" time="0.025">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;1 lb 0 oz&gt; but was: &lt;1 lbs 0 oz&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;1 lb 0 oz&gt; but was: &lt;1 lbs 0 oz&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at app//org.example.TestConverter.test16OuncesToPoundsAndOunces(TestConverter.java:68)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="test32OuncesToPounds()" classname="org.example.TestConverter" time="0.003"/>
+  <testcase name="testZeroOuncesToPounds()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="test32OuncesToPoundsAndOunces()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="test1OunceToPounds()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="test2OuncesToPounds()" classname="org.example.TestConverter" time="0.0"/>
+  <testcase name="test24OuncesToPoundsAndOunces()" classname="org.example.TestConverter" time="0.002">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;1 lb 8 oz&gt; but was: &lt;1 lbs 8 oz&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;1 lb 8 oz&gt; but was: &lt;1 lbs 8 oz&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at app//org.example.TestConverter.test24OuncesToPoundsAndOunces(TestConverter.java:73)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="test16OuncesToPounds()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="testZeroOuncesToPoundsAndOunces()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="test1OunceToPoundsAndOunces()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="test24OuncesToPounds()" classname="org.example.TestConverter" time="0.001"/>
+  <testcase name="test2OuncesToPoundsAndOunces()" classname="org.example.TestConverter" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
